@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "RaceDay SOS (Dev)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=API_BASE_URL=http://10.0.2.2:5080",
+        "--dart-define=MOCK_API=false"
+      ]
+    },
+    {
+      "name": "RaceDay SOS (Mock)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=MOCK_API=true"
+      ]
+    },
+    {
+      "name": "RaceDay SOS (Prod)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=API_BASE_URL=https://api.raceday.vn",
+        "--dart-define=MOCK_API=false"
+      ]
+    }
+  ]
+}

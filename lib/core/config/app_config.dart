@@ -1,0 +1,13 @@
+import 'package:flutter_dotenv/flutter_dotenv.dart';
+
+class AppConfig {
+  const AppConfig._();
+
+  static String get apiBaseUrl {
+    final value = dotenv.env['API_BASE_URL'];
+    if (value == null || value.trim().isEmpty) {
+      throw StateError('Thiếu API_BASE_URL trong file .env');
+    }
+    return value;
+  }
+}
